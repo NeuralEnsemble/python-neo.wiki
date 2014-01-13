@@ -4,7 +4,7 @@ This page keeps track of all neo releases.
 
 ## 0.4 Series
 ### 0.4.0
-Tasks
+[Tasks](0.4.0_tasks)
 
 ## 0.3 Series
 ### 0.3.2
