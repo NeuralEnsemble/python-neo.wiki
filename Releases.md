@@ -8,6 +8,7 @@ This page keeps track of all neo releases.
 
 ## 0.3 Series
 ### 0.3.2
+[Changelog](0.3.2_changelog)
 ### 0.3.1
 [Changelog](0.3.1_changelog)
 ### 0.3.0
