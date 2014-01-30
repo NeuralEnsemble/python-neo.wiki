@@ -7,6 +7,9 @@ This page keeps track of all neo releases.
 - [Tasks](0.4.0_tasks)
 
 ## 0.3 Series
+### 0.3.3
+- [Changelog](0.3.3_changelog)
+
 ### 0.3.2
 - [Changelog](0.3.2_changelog)
 
