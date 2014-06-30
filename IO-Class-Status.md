@@ -28,7 +28,7 @@ This is the porting status of all IO classes.  Please check yours when it is fix
 - [X] ExampleIO,
 - [X] KlustaKwikIO,
 - [ ] MicromedIO,
-- [ ] NeoHdf5IO,
+- [x] NeoHdf5IO,
 - [ ] NeoMatlabIO,
 - [ ] NeuroExplorerIO,
 - [X] NeuroScopeIO,
